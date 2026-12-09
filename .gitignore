@@ -1,0 +1,7 @@
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+/nbproject/private/
+*.class
